@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Grade Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+    }
+    .box {
+      padding: 20px;
+      width: 330px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+    }
+    button {
+      margin-top: 10px;
+      padding: 8px 12px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h2>Grade Calculator</h2>
+
+    <label>Enter your score (0–100):</label><br>
+    <input type="number" id="score" placeholder="Score"><br><br>
+
+    <button onclick="calculateGrade()">Check Grade</button>
+
+    <p id="result"></p>
+  </div>
+
+  <script src="script4.js"></script>
+
+</body>
+</html>
